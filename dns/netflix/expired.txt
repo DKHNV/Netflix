@@ -11,6 +11,8 @@ adc-uswest2-2b1.corp.netflix.com
 adc-uswest2-2b2.corp.netflix.com
 adldap.itp.netflix.com
 ads.netflix.com
+aidsvc.netflix.com
+aidsvc.test.netflix.com
 ajay-test-app.netflix.com
 alert.dta.netflix.com
 android.gameboot.netflix.com
@@ -24,6 +26,7 @@ api-nodequark.test.netflix.com
 api-staging-internal.netflix.com
 api-us.netflix.com
 artifacts.netflix.com
+assetqc.backlot.netflix.com
 billdesk-sihub-encryption-test.netflix.com
 billdesk-sihub-encryption.netflix.com
 billdesk-sihub-signature-prod.netflix.com
@@ -41,7 +44,11 @@ c02.tech.nxtgms.netflix.com
 c4.eu-west-1.prod.netflix.com
 c4.us-east-1.prod.netflix.com
 c4.us-west-2.prod.netflix.com
+ca.netflix.com
 camper.netflix.com
+cbp-eu.nccp.netflix.com
+cbp-us.nccp.netflix.com
+cbp.nccp.netflix.com
 cdn.nxtgms.netflix.com
 cdn.sand.nxtgms.netflix.com
 cdn.tech.nxtgms.netflix.com
@@ -57,6 +64,7 @@ ec2types.test.netflix.com
 egon-wildcard.netflix.com
 egon.netflix.com
 egon.test.netflix.com
+euwest.obiwan.netflix.com
 foggy.netflix.com
 gaas-scar.test.netflix.com
 gotest.netflix.com
@@ -71,6 +79,7 @@ htmltvui.netflix.com
 identity.prod.netflix.com
 identity.staging.netflix.com
 identity.test.netflix.com
+instantgames.netflix.com
 ios.gameboot.netflix.com
 jira.corp.netflix.com
 logging.netflix.com
@@ -107,6 +116,7 @@ pulse-design-tech.prototypes.netflix.com
 ramius.netflix.com
 raven-dev.netflix.com
 sand.nxtgms.netflix.com
+scene-stream.prototypes.netflix.com
 sctweb-old.netflix.com
 siteops-develop.test.netflix.com
 siteops.prod.netflix.com
@@ -134,4 +144,8 @@ venkman.cluster.us-east-1.test.cloud.netflix.com
 wdintegrations.netflix.com
 wdintegrationsdev.netflix.com
 ws.push.sandbox.netflix.com
+www1.netflix.com
+www2.netflix.com
+www3.netflix.com
 yellow2admin-prod.netflix.com
+yellow2admin-test.netflix.com
