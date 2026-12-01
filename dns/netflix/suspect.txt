@@ -1,3 +1,2 @@
 b-mtls.sand.nxtgms.netflix.com
 b-mtls.tech.nxtgms.netflix.com
-roomeo.netflix.com

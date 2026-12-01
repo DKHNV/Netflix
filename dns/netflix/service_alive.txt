@@ -144,7 +144,6 @@ qr.netflix.com
 realtoreel.netflix.com
 request.iro.netflix.com
 research.netflix.com
-roomeo.netflix.com
 sagawardsfyc.netflix.com
 screeningplayer.netflix.com
 secured.netflix.com

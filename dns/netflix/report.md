@@ -1,6 +1,6 @@
 # Netflix DNS Maintenance Report
 
-Generated: `2026-11-30T08:40:47Z`
+Generated: `2026-12-01T02:32:44Z`
 
 ## DNS lifecycle
 
@@ -8,8 +8,8 @@ Generated: `2026-11-30T08:40:47Z`
 |---|---:|
 | Active | 190 |
 | Pending | 0 |
-| Suspect | 3 |
-| Quarantine | 35 |
+| Suspect | 2 |
+| Quarantine | 36 |
 | Excluded | 97 |
 | Expired | 151 |
 
@@ -17,7 +17,7 @@ Generated: `2026-11-30T08:40:47Z`
 
 | State | Hosts |
 |---|---:|
-| Alive | 176 |
+| Alive | 175 |
 | Unknown | 0 |
 | Suspect | 0 |
 | Dead | 17 |
@@ -26,8 +26,8 @@ Generated: `2026-11-30T08:40:47Z`
 
 The score is based on measured HTTPS/TLS checks within the configured calendar-day window. SKIPPED observations are excluded.
 
-Measured hosts: **193**
-Average stability: **91.2%**
+Measured hosts: **192**
+Average stability: **91.1%**
 
 ## Current HTTPS/TLS failures
 
@@ -41,27 +41,27 @@ Average stability: **91.2%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `api-global.netflix.com` | dead | `2026-08-21T17:49:18Z` | 335 | TLS_CERT_ERROR | 100.28.105.134, 13.216.189.215, 98.85.45.78 | 0.0 | 28 |
-| `api-user.netflix.com` | dead | `2026-08-21T17:49:18Z` | 335 | TLS_CERT_ERROR | 100.28.105.134, 13.216.189.215, 98.85.45.78 | 0.0 | 28 |
-| `api.netflix.com` | dead | `2026-08-21T17:49:18Z` | 335 | TLS_CERT_ERROR | 100.28.105.134, 13.216.189.215, 98.85.45.78 | 0.0 | 28 |
-| `appboot.netflix.com` | dead | `2026-08-21T08:09:29Z` | 337 | TLS_CERT_ERROR | 100.28.13.17, 52.206.20.66, 54.224.145.4 | 0.0 | 28 |
-| `dse.netflix.com` | dead | `2026-08-21T08:09:29Z` | 337 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
-| `internationalbenefits.netflix.com` | dead | `2026-08-21T11:46:08Z` | 336 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
-| `microstrategy.netflix.com` | dead | `2026-08-21T08:09:29Z` | 337 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
-| `microstrategydev.netflix.com` | dead | `2026-08-21T08:09:29Z` | 337 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
-| `obiwan.netflix.com` | dead | `2026-08-21T11:46:08Z` | 336 | TIMEOUT | 35.168.152.188, 54.209.43.49, 98.85.207.205 | 0.0 | 28 |
-| `raven.netflix.com` | dead | `2026-08-21T08:09:29Z` | 337 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
-| `secure.netflix.com` | dead | `2026-08-21T08:09:29Z` | 337 | TLS_CERT_ERROR | 45.57.90.1, 45.57.91.1 | 0.0 | 28 |
-| `uiboot.netflix.com` | dead | `2026-08-21T08:09:29Z` | 337 | TLS_CERT_ERROR | 100.28.13.17, 52.206.20.66, 54.224.145.4 | 0.0 | 28 |
-| `useast.obiwan.netflix.com` | dead | `2026-08-21T11:46:08Z` | 336 | TIMEOUT | 35.168.152.188, 54.209.43.49, 98.85.207.205 | 0.0 | 28 |
-| `uswest.obiwan.netflix.com` | dead | `2026-08-21T11:46:08Z` | 336 | TIMEOUT | 35.168.152.188, 54.209.43.49, 98.85.207.205 | 0.0 | 28 |
-| `venkman.cluster.eu-west-1.prod.cloud.netflix.com` | dead | `2026-08-22T17:40:12Z` | 331 | TLS_CERT_ERROR | 107.22.243.248, 18.209.154.243, 3.234.191.246 | 0.0 | 28 |
-| `venkman.cluster.us-east-2.prod.cloud.netflix.com` | dead | `2026-08-22T17:40:12Z` | 331 | TLS_CERT_ERROR | 18.209.154.243, 3.234.191.246, 35.171.10.11 | 0.0 | 28 |
-| `venkman.cluster.us-west-2.prod.cloud.netflix.com` | dead | `2026-08-22T17:40:12Z` | 331 | TLS_CERT_ERROR | 18.209.154.243, 3.234.191.246, 35.171.10.11 | 0.0 | 28 |
+| `api-global.netflix.com` | dead | `2026-08-21T17:49:18Z` | 336 | TLS_CERT_ERROR | 100.28.105.134, 13.216.189.215, 98.85.45.78 | 0.0 | 28 |
+| `api-user.netflix.com` | dead | `2026-08-21T17:49:18Z` | 336 | TLS_CERT_ERROR | 100.28.105.134, 13.216.189.215, 98.85.45.78 | 0.0 | 28 |
+| `api.netflix.com` | dead | `2026-08-21T17:49:18Z` | 336 | TLS_CERT_ERROR | 100.28.105.134, 13.216.189.215, 98.85.45.78 | 0.0 | 28 |
+| `appboot.netflix.com` | dead | `2026-08-21T08:09:29Z` | 338 | TLS_CERT_ERROR | 100.28.13.17, 52.206.20.66, 54.224.145.4 | 0.0 | 28 |
+| `dse.netflix.com` | dead | `2026-08-21T08:09:29Z` | 338 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
+| `internationalbenefits.netflix.com` | dead | `2026-08-21T11:46:08Z` | 337 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
+| `microstrategy.netflix.com` | dead | `2026-08-21T08:09:29Z` | 338 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
+| `microstrategydev.netflix.com` | dead | `2026-08-21T08:09:29Z` | 338 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
+| `obiwan.netflix.com` | dead | `2026-08-21T11:46:08Z` | 337 | TIMEOUT | 35.168.152.188, 54.209.43.49, 98.85.207.205 | 0.0 | 28 |
+| `raven.netflix.com` | dead | `2026-08-21T08:09:29Z` | 338 | TLS_ERROR | 107.20.175.192, 204.236.236.127, 50.17.247.9 | 0.0 | 28 |
+| `secure.netflix.com` | dead | `2026-08-21T08:09:29Z` | 338 | TLS_CERT_ERROR | 45.57.90.1, 45.57.91.1 | 0.0 | 28 |
+| `uiboot.netflix.com` | dead | `2026-08-21T08:09:29Z` | 338 | TLS_CERT_ERROR | 100.28.13.17, 52.206.20.66, 54.224.145.4 | 0.0 | 28 |
+| `useast.obiwan.netflix.com` | dead | `2026-08-21T11:46:08Z` | 337 | TIMEOUT | 35.168.152.188, 54.209.43.49, 98.85.207.205 | 0.0 | 28 |
+| `uswest.obiwan.netflix.com` | dead | `2026-08-21T11:46:08Z` | 337 | TIMEOUT | 35.168.152.188, 54.209.43.49, 98.85.207.205 | 0.0 | 28 |
+| `venkman.cluster.eu-west-1.prod.cloud.netflix.com` | dead | `2026-08-22T17:40:12Z` | 332 | TLS_CERT_ERROR | 18.209.154.243, 3.214.91.176, 3.219.54.248 | 0.0 | 28 |
+| `venkman.cluster.us-east-2.prod.cloud.netflix.com` | dead | `2026-08-22T17:40:12Z` | 332 | TLS_CERT_ERROR | 18.209.154.243, 3.131.252.91, 3.131.81.23 | 0.0 | 28 |
+| `venkman.cluster.us-west-2.prod.cloud.netflix.com` | dead | `2026-08-22T17:40:12Z` | 332 | TLS_CERT_ERROR | 18.209.154.243, 3.234.191.246, 35.171.10.11 | 0.0 | 28 |
 
 ## Discovery
 
-Discovery state updated: `2026-11-30T08:40:47Z`
+Discovery state updated: `2026-12-01T02:32:44Z`
 
 ## Notes
 
