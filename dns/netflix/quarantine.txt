@@ -2,8 +2,8 @@ advertising.staging.netflix.com
 alertprocessor.dta.netflix.com
 android-appboot.test.netflix.com
 apis.netflix.com
+b-mtls.tech.nxtgms.netflix.com
 beholder-api.dta.netflix.com
-bob-api.dta.netflix.com
 codecov.dta.netflix.com
 dev-npp.netflix.com
 dtatestdispatcher.dta.netflix.com
@@ -29,7 +29,6 @@ push.test.netflix.com
 roomeo.netflix.com
 schedule.dta.netflix.com
 screeningplayerd.test.netflix.com
-sn.netflix.com
 staging-npp.netflix.com
 testplan.dta.netflix.com
 thesecret.corp.netflix.com

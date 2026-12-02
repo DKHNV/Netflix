@@ -28,10 +28,9 @@ api-us.netflix.com
 artifacts.netflix.com
 assetqc.backlot.netflix.com
 billdesk-sihub-encryption-test.netflix.com
-billdesk-sihub-encryption.netflix.com
-billdesk-sihub-signature-prod.netflix.com
 billdesk-sihub-signature-test.netflix.com
 blesk.netflix.com
+bob-api.dta.netflix.com
 c00.nxtgms.netflix.com
 c00.sand.nxtgms.netflix.com
 c00.tech.nxtgms.netflix.com
@@ -98,7 +97,6 @@ nimbus-api.dta.netflix.com
 nm.push.test.netflix.com
 notifications.netflix.com
 npp-internal.netflix.com
-nrdp.corp.netflix.com
 nts-cert-testcontent-test.nrd.netflix.com
 nxtgms.netflix.com
 oca-api-4r05pct.netflix.com
@@ -121,6 +119,7 @@ sctweb-old.netflix.com
 siteops-develop.test.netflix.com
 siteops.prod.netflix.com
 siteops.test.netflix.com
+sn.netflix.com
 sourcegraph.netflix.com
 staging-npp-internal.netflix.com
 stash.corp.netflix.com
