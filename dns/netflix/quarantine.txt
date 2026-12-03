@@ -4,7 +4,6 @@ android-appboot.test.netflix.com
 apis.netflix.com
 b-mtls.tech.nxtgms.netflix.com
 beholder-api.dta.netflix.com
-codecov.dta.netflix.com
 dev-npp.netflix.com
 dtatestdispatcher.dta.netflix.com
 help.test.netflix.com
@@ -30,6 +29,5 @@ roomeo.netflix.com
 schedule.dta.netflix.com
 screeningplayerd.test.netflix.com
 staging-npp.netflix.com
-testplan.dta.netflix.com
 thesecret.corp.netflix.com
 wwws.netflix.com

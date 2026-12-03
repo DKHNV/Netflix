@@ -51,6 +51,7 @@ cbp.nccp.netflix.com
 cdn.nxtgms.netflix.com
 cdn.sand.nxtgms.netflix.com
 cdn.tech.nxtgms.netflix.com
+codecov.dta.netflix.com
 confluence.corp.netflix.com
 copyrightenforcement.netflix.com
 copyrightenforcement.test.netflix.com
@@ -133,6 +134,7 @@ tech.nxtgms.netflix.com
 tenfootui.cast.netflix.com
 tenfootui.netflix.com
 testcamper.netflix.com
+testplan.dta.netflix.com
 thrifty20.netflix.com
 utpublish.dta.netflix.com
 v6.eu-west-1.probnik.netflix.com
