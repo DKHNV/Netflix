@@ -25,7 +25,6 @@ api-latam.netflix.com
 api-nodequark.test.netflix.com
 api-staging-internal.netflix.com
 api-us.netflix.com
-artifacts.netflix.com
 assetqc.backlot.netflix.com
 billdesk-sihub-encryption-test.netflix.com
 billdesk-sihub-signature-test.netflix.com
@@ -115,7 +114,6 @@ promotion.dta.netflix.com
 prototypes.netflix.com
 pulse-design-tech.prototypes.netflix.com
 ramius.netflix.com
-raven-dev.netflix.com
 sand.nxtgms.netflix.com
 scene-stream.prototypes.netflix.com
 schedule.dta.netflix.com
