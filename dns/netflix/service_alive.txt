@@ -17,7 +17,6 @@ athena.netflix.com
 autocomplete.netflix.com
 awards.netflix.com
 b-mtls.nxtgms.netflix.com
-b-mtls.sand.nxtgms.netflix.com
 backlot.netflix.com
 backlothelp.netflix.com
 beehive2.netflix.com

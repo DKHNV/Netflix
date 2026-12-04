@@ -98,11 +98,13 @@ nimbus-api.dta.netflix.com
 nm.push.test.netflix.com
 notifications.netflix.com
 npp-internal.netflix.com
+nrdp.staging.netflix.com
 nts-cert-testcontent-test.nrd.netflix.com
 nxtgms.netflix.com
 oca-api-4r05pct.netflix.com
 oca-api-4r1pct.netflix.com
 oca-api-4r2pct.netflix.com
+oca-api-4region.netflix.com
 oca-api.us-east-2.prodaa.netflix.com
 oldobi-sgt.netflix.com
 origin-sod.test.netflix.com
@@ -116,6 +118,7 @@ ramius.netflix.com
 raven-dev.netflix.com
 sand.nxtgms.netflix.com
 scene-stream.prototypes.netflix.com
+schedule.dta.netflix.com
 sctweb-old.netflix.com
 siteops-develop.test.netflix.com
 siteops.prod.netflix.com
@@ -136,7 +139,6 @@ tenfootui.netflix.com
 testcamper.netflix.com
 testplan.dta.netflix.com
 thrifty20.netflix.com
-utpublish.dta.netflix.com
 v6.eu-west-1.probnik.netflix.com
 v6.us-east-1.probnik.netflix.com
 v6.us-west-2.probnik.netflix.com

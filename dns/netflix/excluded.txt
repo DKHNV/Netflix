@@ -32,9 +32,7 @@ ichnaea.staging.netflix.com
 ichnaea.test.netflix.com
 id.staging.netflix.com
 id.test.netflix.com
-interactive-discovery.prototypes.netflix.com
 irot.test.netflix.com
-local.dta.netflix.com
 logs.staging.netflix.com
 logs.test.netflix.com
 monet.test.netflix.com
@@ -88,6 +86,7 @@ test.security.netflix.com
 tls.develop.test.cloud.netflix.com
 tlscontrol.develop.test.cloud.netflix.com
 turbot.test.netflix.com
+utpublish.dta.netflix.com
 ws.push.staging.netflix.com
 ws.push.test.netflix.com
 ws.test.netflix.com
