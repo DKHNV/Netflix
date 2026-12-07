@@ -13,7 +13,6 @@ adldap.itp.netflix.com
 ads.netflix.com
 aidsvc.netflix.com
 aidsvc.test.netflix.com
-ajay-test-app.netflix.com
 alert.dta.netflix.com
 android.gameboot.netflix.com
 api-eu.netflix.com
