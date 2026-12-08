@@ -1,3 +1,4 @@
+artifacts.netflix.com
 b-mtls.nxtgms.netflix.com
 billdesk-sihub-encryption.netflix.com
 billdesk-sihub-signature-prod.netflix.com
