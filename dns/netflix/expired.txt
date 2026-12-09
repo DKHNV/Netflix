@@ -20,7 +20,6 @@ api-int-internal.test.netflix.com
 api-internal.netflix.com
 api-internal.test.netflix.com
 api-latam.netflix.com
-api-nodequark.test.netflix.com
 api-staging-internal.netflix.com
 api-us.netflix.com
 assetqc.backlot.netflix.com
@@ -62,7 +61,6 @@ gotest.netflix.com
 helix-prod-202510-202610.netflix.com
 hopper-stream.prototypes.netflix.com
 htmltvui.netflix.com
-identity.staging.netflix.com
 identity.test.netflix.com
 instantgames.netflix.com
 ios.gameboot.netflix.com
@@ -70,7 +68,6 @@ logging.netflix.com
 mgkverifytest.security.netflix.com
 nbc.prod.netflix.com
 netcertlab01.corp.netflix.com
-nm.push.test.netflix.com
 notifications.netflix.com
 nrdp.staging.netflix.com
 nts-cert-testcontent-test.nrd.netflix.com
