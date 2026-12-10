@@ -52,6 +52,7 @@ codecov.dta.netflix.com
 copyrightenforcement.netflix.com
 copyrightenforcement.test.netflix.com
 design-tech-real-data.prototypes.netflix.com
+dev-npp.netflix.com
 dnajs.prod.netflix.com
 dnajs.test.netflix.com
 ec2types.test.netflix.com
@@ -69,7 +70,16 @@ logging.netflix.com
 mgkverifytest.security.netflix.com
 nbc.prod.netflix.com
 netcertlab01.corp.netflix.com
+nm.push.staging.eu-west-1.internal.dradis.netflix.com
+nm.push.staging.eu-west-1.netflix.com
+nm.push.staging.us-east-1.internal.dradis.netflix.com
+nm.push.staging.us-east-1.netflix.com
+nm.push.staging.us-east-2.internal.dradis.netflix.com
+nm.push.staging.us-east-2.netflix.com
+nm.push.staging.us-west-2.internal.dradis.netflix.com
+nm.push.staging.us-west-2.netflix.com
 notifications.netflix.com
+npp.netflix.com
 nrdp.staging.netflix.com
 nts-cert-testcontent-test.nrd.netflix.com
 nxtgms.netflix.com
@@ -91,6 +101,7 @@ screeningplayerd.test.netflix.com
 sctweb-old.netflix.com
 sn.netflix.com
 sourcegraph.netflix.com
+staging-npp.netflix.com
 sue.dta.netflix.com
 tech.nxtgms.netflix.com
 tenfootui.netflix.com

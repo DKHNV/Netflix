@@ -7,7 +7,6 @@ b-mtls.tech.nxtgms.netflix.com
 beholder-api.dta.netflix.com
 billdesk-sihub-encryption.netflix.com
 billdesk-sihub-signature-prod.netflix.com
-dev-npp.netflix.com
 dtatestdispatcher.dta.netflix.com
 help.test.netflix.com
 helpd.test.netflix.com
@@ -17,18 +16,8 @@ interactive-discovery.prototypes.netflix.com
 live-proto-tv.prototypes.netflix.com
 local.dta.netflix.com
 muse.netflix.com
-nm.push.staging.eu-west-1.internal.dradis.netflix.com
-nm.push.staging.eu-west-1.netflix.com
-nm.push.staging.us-east-1.internal.dradis.netflix.com
-nm.push.staging.us-east-1.netflix.com
-nm.push.staging.us-east-2.internal.dradis.netflix.com
-nm.push.staging.us-east-2.netflix.com
-nm.push.staging.us-west-2.internal.dradis.netflix.com
-nm.push.staging.us-west-2.netflix.com
-npp.netflix.com
 nrdp.corp.netflix.com
 nrdpcrash.dta.netflix.com
 push.test.netflix.com
 roomeo.netflix.com
-staging-npp.netflix.com
 thesecret.corp.netflix.com
