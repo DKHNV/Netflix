@@ -1,7 +1,6 @@
 advertising.staging.netflix.com
 alertprocessor.dta.netflix.com
 android-appboot.test.netflix.com
-apis.netflix.com
 b-mtls.nxtgms.netflix.com
 b-mtls.sand.nxtgms.netflix.com
 b-mtls.tech.nxtgms.netflix.com
@@ -33,4 +32,3 @@ push.test.netflix.com
 roomeo.netflix.com
 staging-npp.netflix.com
 thesecret.corp.netflix.com
-wwws.netflix.com

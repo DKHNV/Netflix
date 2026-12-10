@@ -22,6 +22,7 @@ api-internal.test.netflix.com
 api-latam.netflix.com
 api-staging-internal.netflix.com
 api-us.netflix.com
+apis.netflix.com
 assetqc.backlot.netflix.com
 billdesk-sihub-encryption-test.netflix.com
 billdesk-sihub-signature-test.netflix.com
@@ -104,5 +105,6 @@ venkman.cluster.us-east-1.test.cloud.netflix.com
 www1.netflix.com
 www2.netflix.com
 www3.netflix.com
+wwws.netflix.com
 yellow2admin-prod.netflix.com
 yellow2admin-test.netflix.com
