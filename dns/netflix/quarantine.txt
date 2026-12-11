@@ -17,7 +17,7 @@ live-proto-tv.prototypes.netflix.com
 local.dta.netflix.com
 muse.netflix.com
 nrdp.corp.netflix.com
-nrdpcrash.dta.netflix.com
 push.test.netflix.com
 roomeo.netflix.com
 thesecret.corp.netflix.com
+utpublish.dta.netflix.com

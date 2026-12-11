@@ -114,7 +114,6 @@ test.security.netflix.com
 tls.develop.test.cloud.netflix.com
 tlscontrol.develop.test.cloud.netflix.com
 turbot.test.netflix.com
-utpublish.dta.netflix.com
 wdintegrationsdev.netflix.com
 ws.push.sandbox.netflix.com
 ws.push.staging.netflix.com
