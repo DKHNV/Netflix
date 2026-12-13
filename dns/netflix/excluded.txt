@@ -32,6 +32,7 @@ egon.test.netflix.com
 embed.develop-stage.netflix.com
 embed.release-stage.netflix.com
 eworley-tls-curve-validation.test.cloud.netflix.com
+gaas-scar.test.netflix.com
 graphit.dta.netflix.com
 handler.dta.netflix.com
 help.stage.netflix.com
@@ -44,6 +45,7 @@ ichnaea.test.netflix.com
 id.staging.netflix.com
 id.test.netflix.com
 identity.staging.netflix.com
+identity.test.netflix.com
 irot.test.netflix.com
 jira.corp.netflix.com
 logparser.dta.netflix.com
@@ -109,6 +111,7 @@ stash.corp.netflix.com
 stitch.dta.netflix.com
 subtools-sandbox.netflix.com
 subtools-test.netflix.com
+sue.dta.netflix.com
 test.deeplink.netflix.com
 test.games.netflix.com
 test.security.netflix.com
