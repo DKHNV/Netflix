@@ -12,4 +12,5 @@ siteops.prod.netflix.com
 stash.netflix.com
 subtools-prod.netflix.com
 tenfootui.cast.netflix.com
+venkman.cluster.us-east-1.prod.cloud.netflix.com
 wdintegrations.netflix.com

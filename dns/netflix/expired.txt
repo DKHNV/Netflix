@@ -66,6 +66,7 @@ hopper-stream.prototypes.netflix.com
 htmltvui.netflix.com
 instantgames.netflix.com
 ios.gameboot.netflix.com
+live-proto-tv.prototypes.netflix.com
 logging.netflix.com
 mgkverifytest.security.netflix.com
 nbc.prod.netflix.com

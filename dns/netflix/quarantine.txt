@@ -13,7 +13,6 @@ help.test.netflix.com
 helpd.test.netflix.com
 helpqa.test.netflix.com
 interactive-discovery.prototypes.netflix.com
-live-proto-tv.prototypes.netflix.com
 local.dta.netflix.com
 muse.netflix.com
 nrdp.corp.netflix.com
@@ -22,3 +21,5 @@ raven-dev.netflix.com
 roomeo.netflix.com
 thesecret.corp.netflix.com
 utpublish.dta.netflix.com
+wdintegrationsdev.netflix.com
+ws.push.sandbox.netflix.com
