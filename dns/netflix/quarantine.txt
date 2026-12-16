@@ -2,6 +2,7 @@ ads.netflix.com
 ajay-test-app.netflix.com
 alertprocessor.dta.netflix.com
 android-appboot.test.netflix.com
+api-nodequark.test.netflix.com
 artifacts.netflix.com
 b-mtls.nxtgms.netflix.com
 b-mtls.sand.nxtgms.netflix.com
@@ -25,6 +26,7 @@ hoa-api.dta.netflix.com
 hoc.dta.netflix.com
 hoke-api.dta.netflix.com
 identity.prod.netflix.com
+identity.staging.netflix.com
 interactive-discovery.prototypes.netflix.com
 jira.corp.netflix.com
 local.dta.netflix.com
@@ -38,6 +40,7 @@ mriserver.netflix.com
 muse.netflix.com
 nhegdefirstdeploy.netflix.com
 nimbus-api.dta.netflix.com
+nm.push.test.netflix.com
 npp-internal.netflix.com
 nrdp.corp.netflix.com
 origin-sod.test.netflix.com

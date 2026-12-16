@@ -2,7 +2,6 @@ ads.test.netflix.com
 adstr.test.netflix.com
 advertising.test.netflix.com
 android-appboot-staging.netflix.com
-api-nodequark.test.netflix.com
 api-us.test.netflix.com
 api-useast-test.netflix.com
 api.test.netflix.com
@@ -34,7 +33,6 @@ ichnaea.staging.netflix.com
 ichnaea.test.netflix.com
 id.staging.netflix.com
 id.test.netflix.com
-identity.staging.netflix.com
 identity.test.netflix.com
 irot.test.netflix.com
 logs.staging.netflix.com
@@ -47,7 +45,6 @@ nm.push.prod.us-east-2.internal.dradis.netflix.com
 nm.push.prod.us-west-2.internal.dradis.netflix.com
 nm.push.sandbox.netflix.com
 nm.push.staging.netflix.com
-nm.push.test.netflix.com
 nmtracking.test.netflix.com
 nrdp.staging.netflix.com
 ntag.staging.netflix.com
