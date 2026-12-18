@@ -59,7 +59,6 @@ dnajs.test.netflix.com
 ec2types.test.netflix.com
 euwest.obiwan.netflix.com
 foggy.netflix.com
-gotest.netflix.com
 helix-prod-202510-202610.netflix.com
 hopper-mobile.prototypes.netflix.com
 hopper-stream.prototypes.netflix.com

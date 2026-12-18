@@ -48,9 +48,11 @@ fast.com
 ftl-www.netflix.com
 ftl.netflix.com
 fyc.netflix.com
+g.netflix.com
 gaas-content.netflix.com
 games.netflix.com
 go.netflix.com
+go2.netflix.com
 graphhub.netflix.com
 guilds.netflix.com
 help.netflix.com
