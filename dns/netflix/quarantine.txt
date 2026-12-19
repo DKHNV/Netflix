@@ -43,8 +43,10 @@ nimbus-api.dta.netflix.com
 nm.push.test.netflix.com
 npp-internal.netflix.com
 nrdp.corp.netflix.com
+nrdp.staging.netflix.com
 origin-sod.test.netflix.com
 promotion.dta.netflix.com
+prototypes.netflix.com
 push.test.netflix.com
 ramius.netflix.com
 raven-dev.netflix.com
@@ -60,8 +62,9 @@ subtools-prod.netflix.com
 subtools-sandbox.netflix.com
 subtools-test.netflix.com
 tenfootui.cast.netflix.com
-thesecret.corp.netflix.com
 utpublish.dta.netflix.com
+venkman.cluster.us-east-1.prod.cloud.netflix.com
+venkman.cluster.us-east-1.test.cloud.netflix.com
 wdintegrations.netflix.com
 wdintegrationsdev.netflix.com
 ws.push.sandbox.netflix.com

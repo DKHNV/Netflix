@@ -48,7 +48,6 @@ nm.push.prod.us-west-2.internal.dradis.netflix.com
 nm.push.sandbox.netflix.com
 nm.push.staging.netflix.com
 nmtracking.test.netflix.com
-nrdp.staging.netflix.com
 ntag.staging.netflix.com
 ntag.test.netflix.com
 nts-cert-testcontent-test.nrd.netflix.com
@@ -64,7 +63,6 @@ opstools.obiwan.stage.netflix.com
 partnerapi.sandbox.netflix.com
 partnerapi.test.netflix.com
 presentationtracking.test.netflix.com
-prototypes.netflix.com
 pulse-design-tech.prototypes.netflix.com
 push.prod.eu-west-1.internal.dradis.netflix.com
 push.prod.us-east-1.internal.dradis.netflix.com
@@ -94,7 +92,6 @@ test.security.netflix.com
 tls.develop.test.cloud.netflix.com
 tlscontrol.develop.test.cloud.netflix.com
 turbot.test.netflix.com
-venkman.cluster.us-east-1.test.cloud.netflix.com
 ws.push.staging.netflix.com
 ws.push.test.netflix.com
 ws.test.netflix.com
