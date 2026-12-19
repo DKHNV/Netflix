@@ -40,6 +40,7 @@ logs.staging.netflix.com
 logs.test.netflix.com
 monet.test.netflix.com
 nbc.test.netflix.com
+ncds.test.netflix.com
 nm.push.prod.eu-west-1.internal.dradis.netflix.com
 nm.push.prod.us-east-1.internal.dradis.netflix.com
 nm.push.prod.us-east-2.internal.dradis.netflix.com
