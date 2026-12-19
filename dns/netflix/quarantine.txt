@@ -20,8 +20,6 @@ egon.test.netflix.com
 graphit.dta.netflix.com
 handler.dta.netflix.com
 help.test.netflix.com
-helpd.test.netflix.com
-helpqa.test.netflix.com
 hoa-api.dta.netflix.com
 hoc.dta.netflix.com
 hoke-api.dta.netflix.com

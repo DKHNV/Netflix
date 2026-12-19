@@ -60,6 +60,8 @@ ec2types.test.netflix.com
 euwest.obiwan.netflix.com
 foggy.netflix.com
 helix-prod-202510-202610.netflix.com
+helpd.test.netflix.com
+helpqa.test.netflix.com
 hopper-mobile.prototypes.netflix.com
 hopper-stream.prototypes.netflix.com
 htmltvui.netflix.com
@@ -98,7 +100,6 @@ sn.netflix.com
 sourcegraph.netflix.com
 staging-npp.netflix.com
 tech.nxtgms.netflix.com
-tenfootui.netflix.com
 testcamper.netflix.com
 testplan.dta.netflix.com
 thesecret.corp.netflix.com
