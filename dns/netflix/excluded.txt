@@ -26,7 +26,6 @@ dextert.test.netflix.com
 embed.develop-stage.netflix.com
 embed.release-stage.netflix.com
 eworley-tls-curve-validation.test.cloud.netflix.com
-gaas-scar.test.netflix.com
 gotest.netflix.com
 help.stage.netflix.com
 helpt.test.netflix.com
@@ -34,7 +33,6 @@ ichnaea.staging.netflix.com
 ichnaea.test.netflix.com
 id.staging.netflix.com
 id.test.netflix.com
-identity.test.netflix.com
 irot.test.netflix.com
 logs.staging.netflix.com
 logs.test.netflix.com
@@ -85,7 +83,6 @@ sgw.stagingb.cloud.netflix.com
 sharkboot.test.netflix.com
 slmprovisioner.test.netflix.com
 spetools.test.netflix.com
-sue.dta.netflix.com
 test.deeplink.netflix.com
 test.games.netflix.com
 test.security.netflix.com

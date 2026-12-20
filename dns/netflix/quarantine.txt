@@ -17,6 +17,7 @@ dtatestdispatcher.dta.netflix.com
 egon-wildcard.netflix.com
 egon.netflix.com
 egon.test.netflix.com
+gaas-scar.test.netflix.com
 graphit.dta.netflix.com
 handler.dta.netflix.com
 help.test.netflix.com
@@ -25,6 +26,7 @@ hoc.dta.netflix.com
 hoke-api.dta.netflix.com
 identity.prod.netflix.com
 identity.staging.netflix.com
+identity.test.netflix.com
 interactive-discovery.prototypes.netflix.com
 jira.corp.netflix.com
 local.dta.netflix.com
@@ -59,6 +61,7 @@ stitch.dta.netflix.com
 subtools-prod.netflix.com
 subtools-sandbox.netflix.com
 subtools-test.netflix.com
+sue.dta.netflix.com
 tenfootui.cast.netflix.com
 utpublish.dta.netflix.com
 venkman.cluster.us-east-1.prod.cloud.netflix.com
