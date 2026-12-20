@@ -20,7 +20,6 @@ egon.test.netflix.com
 gaas-scar.test.netflix.com
 graphit.dta.netflix.com
 handler.dta.netflix.com
-help.test.netflix.com
 hoa-api.dta.netflix.com
 hoc.dta.netflix.com
 hoke-api.dta.netflix.com
@@ -47,7 +46,6 @@ nrdp.staging.netflix.com
 origin-sod.test.netflix.com
 promotion.dta.netflix.com
 prototypes.netflix.com
-push.test.netflix.com
 ramius.netflix.com
 raven-dev.netflix.com
 roomeo.netflix.com
