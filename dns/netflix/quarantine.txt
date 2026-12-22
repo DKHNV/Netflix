@@ -7,13 +7,11 @@ artifacts.netflix.com
 b-mtls.nxtgms.netflix.com
 b-mtls.sand.nxtgms.netflix.com
 b-mtls.tech.nxtgms.netflix.com
-beholder-api.dta.netflix.com
 billdesk-sihub-encryption.netflix.com
 billdesk-sihub-signature-prod.netflix.com
 confluence.corp.netflix.com
 csi.dta.netflix.com
 dev-npp-internal.netflix.com
-dtatestdispatcher.dta.netflix.com
 egon-wildcard.netflix.com
 egon.netflix.com
 egon.test.netflix.com

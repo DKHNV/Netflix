@@ -69,6 +69,8 @@ itunes.prod.cloud.netflix.com
 jet-api.netflix.com
 jira.netflix.com
 jobs.netflix.com
+jws.prod.security.netflix.com
+jws.test.security.netflix.com
 kidsqr.netflix.com
 lacounty.netflix.com
 launcher.netflix.com
