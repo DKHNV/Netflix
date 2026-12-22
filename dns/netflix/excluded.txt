@@ -1,6 +1,7 @@
 ads.test.netflix.com
 adstr.test.netflix.com
 advertising.test.netflix.com
+aidsvc.test.netflix.com
 android-appboot-staging.netflix.com
 api-us.test.netflix.com
 api-useast-test.netflix.com
@@ -80,6 +81,7 @@ release-int.test.netflix.com
 release-stage.netflix.com
 release.staging.ssic.netflix.com
 request.irot.test.netflix.com
+scene-stream.prototypes.netflix.com
 screeningplayert.test.netflix.com
 sgw.staginga.cloud.netflix.com
 sgw.stagingb.cloud.netflix.com
@@ -89,6 +91,7 @@ spetools.test.netflix.com
 test.deeplink.netflix.com
 test.games.netflix.com
 test.security.netflix.com
+thesecret.corp.netflix.com
 tls.develop.test.cloud.netflix.com
 tlscontrol.develop.test.cloud.netflix.com
 turbot.test.netflix.com

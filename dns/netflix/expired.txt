@@ -11,8 +11,6 @@ adc-uswest2-2b1.corp.netflix.com
 adc-uswest2-2b2.corp.netflix.com
 adldap.itp.netflix.com
 advertising.staging.netflix.com
-aidsvc.netflix.com
-aidsvc.test.netflix.com
 alert.dta.netflix.com
 android.gameboot.netflix.com
 api-eu.netflix.com
@@ -55,7 +53,6 @@ helpd.test.netflix.com
 helpqa.test.netflix.com
 hopper-mobile.prototypes.netflix.com
 htmltvui.netflix.com
-instantgames.netflix.com
 ios.gameboot.netflix.com
 live-proto-tv.prototypes.netflix.com
 logging.netflix.com
@@ -82,7 +79,6 @@ prehire-stage.netflix.com
 prod.deeplink.netflix.com
 push.test.netflix.com
 sand.nxtgms.netflix.com
-scene-stream.prototypes.netflix.com
 schedule.dta.netflix.com
 screeningplayerd.test.netflix.com
 sctweb-old.netflix.com
@@ -92,7 +88,6 @@ staging-npp.netflix.com
 tech.nxtgms.netflix.com
 testcamper.netflix.com
 testplan.dta.netflix.com
-thesecret.corp.netflix.com
 thrifty20.netflix.com
 v6.eu-west-1.probnik.netflix.com
 v6.us-east-1.probnik.netflix.com
