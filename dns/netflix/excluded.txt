@@ -65,7 +65,6 @@ opstools.obiwan.stage.netflix.com
 partnerapi.sandbox.netflix.com
 partnerapi.test.netflix.com
 presentationtracking.test.netflix.com
-pulse-design-tech.prototypes.netflix.com
 push.prod.eu-west-1.internal.dradis.netflix.com
 push.prod.us-east-1.internal.dradis.netflix.com
 push.prod.us-east-2.internal.dradis.netflix.com
