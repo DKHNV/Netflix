@@ -1,14 +1,3 @@
 aidsvc.netflix.com
-assetqc.backlot.netflix.com
-blesk.netflix.com
-ca.netflix.com
-cbp-eu.nccp.netflix.com
-cbp-us.nccp.netflix.com
-cbp.nccp.netflix.com
-dnajs.prod.netflix.com
-euwest.obiwan.netflix.com
 instantgames.netflix.com
-oldobi-sgt.netflix.com
-www1.netflix.com
-www2.netflix.com
-www3.netflix.com
+sn.netflix.com

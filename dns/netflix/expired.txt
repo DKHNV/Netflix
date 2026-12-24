@@ -25,7 +25,6 @@ apis.netflix.com
 beholder-api.dta.netflix.com
 billdesk-sihub-encryption-test.netflix.com
 billdesk-sihub-signature-test.netflix.com
-bob-api.dta.netflix.com
 c00.nxtgms.netflix.com
 c00.sand.nxtgms.netflix.com
 c00.tech.nxtgms.netflix.com
@@ -84,7 +83,6 @@ sand.nxtgms.netflix.com
 schedule.dta.netflix.com
 screeningplayerd.test.netflix.com
 sctweb-old.netflix.com
-sn.netflix.com
 sourcegraph.netflix.com
 staging-npp.netflix.com
 tech.nxtgms.netflix.com
