@@ -41,7 +41,6 @@ camper.netflix.com
 cdn.nxtgms.netflix.com
 cdn.sand.nxtgms.netflix.com
 cdn.tech.nxtgms.netflix.com
-codecov.dta.netflix.com
 copyrightenforcement.netflix.com
 copyrightenforcement.test.netflix.com
 dev-npp.netflix.com
@@ -87,7 +86,6 @@ sourcegraph.netflix.com
 staging-npp.netflix.com
 tech.nxtgms.netflix.com
 testcamper.netflix.com
-testplan.dta.netflix.com
 thrifty20.netflix.com
 v6.eu-west-1.probnik.netflix.com
 v6.us-east-1.probnik.netflix.com
