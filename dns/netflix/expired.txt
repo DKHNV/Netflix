@@ -12,6 +12,7 @@ adc-uswest2-2b2.corp.netflix.com
 adldap.itp.netflix.com
 advertising.staging.netflix.com
 alert.dta.netflix.com
+android-appboot.test.netflix.com
 android.gameboot.netflix.com
 api-eu.netflix.com
 api-global-prefix.netflix.com
@@ -56,7 +57,7 @@ htmltvui.netflix.com
 ios.gameboot.netflix.com
 live-proto-tv.prototypes.netflix.com
 logging.netflix.com
-mgkverifytest.security.netflix.com
+muse.netflix.com
 netcertlab01.corp.netflix.com
 nm.push.staging.eu-west-1.internal.dradis.netflix.com
 nm.push.staging.eu-west-1.netflix.com

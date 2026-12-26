@@ -1,7 +1,6 @@
 ads.netflix.com
 ajay-test-app.netflix.com
 alertprocessor.dta.netflix.com
-android-appboot.test.netflix.com
 api-nodequark.test.netflix.com
 artifacts.netflix.com
 b-mtls.nxtgms.netflix.com
@@ -35,7 +34,6 @@ microstrategyapi.netflix.com
 microstrategydevapi.netflix.com
 mopro-torrent-server.dta.netflix.com
 mriserver.netflix.com
-muse.netflix.com
 nbc.prod.netflix.com
 nhegdefirstdeploy.netflix.com
 nimbus-api.dta.netflix.com
@@ -43,6 +41,7 @@ nm.push.test.netflix.com
 npp-internal.netflix.com
 nrdp.corp.netflix.com
 nrdp.staging.netflix.com
+nts-cert-testcontent-test.nrd.netflix.com
 oca-api.us-east-2.prodaa.netflix.com
 origin-sod.test.netflix.com
 promotion.dta.netflix.com
