@@ -82,6 +82,7 @@ release-stage.netflix.com
 release.staging.ssic.netflix.com
 request.irot.test.netflix.com
 scene-stream.prototypes.netflix.com
+schedule.dta.netflix.com
 screeningplayert.test.netflix.com
 sgw.staginga.cloud.netflix.com
 sgw.stagingb.cloud.netflix.com

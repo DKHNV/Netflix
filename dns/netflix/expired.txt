@@ -80,7 +80,6 @@ prehire-stage.netflix.com
 prod.deeplink.netflix.com
 push.test.netflix.com
 sand.nxtgms.netflix.com
-schedule.dta.netflix.com
 screeningplayerd.test.netflix.com
 sctweb-old.netflix.com
 sourcegraph.netflix.com
