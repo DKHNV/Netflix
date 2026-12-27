@@ -1,15 +1,6 @@
 ablaze-beta.prod.netflix.com
 ablaze.prod.netflix.com
 ablaze.test.netflix.com
-adc-useast1-1c1.corp.netflix.com
-adc-useast1-1c2.corp.netflix.com
-adc-useast1-1d1.corp.netflix.com
-adc-useast1-1d2.corp.netflix.com
-adc-uswest2-2a1.corp.netflix.com
-adc-uswest2-2a2.corp.netflix.com
-adc-uswest2-2b1.corp.netflix.com
-adc-uswest2-2b2.corp.netflix.com
-adldap.itp.netflix.com
 advertising.staging.netflix.com
 alert.dta.netflix.com
 alertprocessor.dta.netflix.com

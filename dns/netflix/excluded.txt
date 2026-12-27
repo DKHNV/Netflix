@@ -1,3 +1,11 @@
+adc-useast1-1c1.corp.netflix.com
+adc-useast1-1c2.corp.netflix.com
+adc-useast1-1d1.corp.netflix.com
+adc-useast1-1d2.corp.netflix.com
+adc-uswest2-2a1.corp.netflix.com
+adc-uswest2-2a2.corp.netflix.com
+adc-uswest2-2b1.corp.netflix.com
+adc-uswest2-2b2.corp.netflix.com
 ads.test.netflix.com
 adstr.test.netflix.com
 advertising.test.netflix.com
