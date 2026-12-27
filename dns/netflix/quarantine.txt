@@ -1,6 +1,5 @@
 ads.netflix.com
 ajay-test-app.netflix.com
-alertprocessor.dta.netflix.com
 api-nodequark.test.netflix.com
 artifacts.netflix.com
 b-mtls.nxtgms.netflix.com

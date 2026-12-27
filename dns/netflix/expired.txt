@@ -12,6 +12,7 @@ adc-uswest2-2b2.corp.netflix.com
 adldap.itp.netflix.com
 advertising.staging.netflix.com
 alert.dta.netflix.com
+alertprocessor.dta.netflix.com
 android-appboot.test.netflix.com
 android.gameboot.netflix.com
 api-eu.netflix.com
