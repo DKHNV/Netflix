@@ -58,7 +58,9 @@ guilds.netflix.com
 help.netflix.com
 hydra.netflix.com
 ichnaea-web.netflix.com
+id.int.netflix.com
 id.netflix.com
+id.release.int.netflix.com
 internaljobs.netflix.com
 ios.prod.dradis.netflix.com
 ios.sharkboot.netflix.com
