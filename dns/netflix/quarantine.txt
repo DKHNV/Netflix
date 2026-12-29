@@ -1,4 +1,6 @@
 ads.netflix.com
+aidsvc.netflix.com
+aidsvc.test.netflix.com
 ajay-test-app.netflix.com
 api-nodequark.test.netflix.com
 artifacts.netflix.com
@@ -34,6 +36,7 @@ hopper-stream.prototypes.netflix.com
 identity.prod.netflix.com
 identity.staging.netflix.com
 identity.test.netflix.com
+instantgames.netflix.com
 interactive-discovery.prototypes.netflix.com
 jira.corp.netflix.com
 local.dta.netflix.com
@@ -61,6 +64,7 @@ pulse-design-tech.prototypes.netflix.com
 ramius.netflix.com
 raven-dev.netflix.com
 roomeo.netflix.com
+scene-stream.prototypes.netflix.com
 siteops-develop.test.netflix.com
 siteops.prod.netflix.com
 siteops.test.netflix.com
@@ -74,6 +78,7 @@ subtools-test.netflix.com
 sue.dta.netflix.com
 tenfootui.cast.netflix.com
 tenfootui.netflix.com
+thesecret.corp.netflix.com
 utpublish.dta.netflix.com
 venkman.cluster.us-east-1.prod.cloud.netflix.com
 venkman.cluster.us-east-1.test.cloud.netflix.com
