@@ -70,6 +70,7 @@ pay-helix.netflix.com
 prehire-stage.netflix.com
 prod.deeplink.netflix.com
 push.test.netflix.com
+roomeo.netflix.com
 sand.nxtgms.netflix.com
 screeningplayerd.test.netflix.com
 sctweb-old.netflix.com

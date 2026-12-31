@@ -63,7 +63,6 @@ prototypes.netflix.com
 pulse-design-tech.prototypes.netflix.com
 ramius.netflix.com
 raven-dev.netflix.com
-roomeo.netflix.com
 scene-stream.prototypes.netflix.com
 siteops-develop.test.netflix.com
 siteops.prod.netflix.com

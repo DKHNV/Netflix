@@ -1,2 +1,3 @@
+adldap.itp.netflix.com
 oca-api-4region.netflix.com
 sn.netflix.com
