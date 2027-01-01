@@ -15,6 +15,7 @@ api-latam.netflix.com
 api-staging-internal.netflix.com
 api-us.netflix.com
 apis.netflix.com
+b-mtls.tech.nxtgms.netflix.com
 beholder-api.dta.netflix.com
 billdesk-sihub-encryption-test.netflix.com
 billdesk-sihub-signature-test.netflix.com
@@ -72,7 +73,6 @@ prod.deeplink.netflix.com
 push.test.netflix.com
 roomeo.netflix.com
 sand.nxtgms.netflix.com
-screeningplayerd.test.netflix.com
 sctweb-old.netflix.com
 sourcegraph.netflix.com
 staging-npp.netflix.com
