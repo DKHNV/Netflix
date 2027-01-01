@@ -15,6 +15,7 @@ ca.netflix.com
 cbp-eu.nccp.netflix.com
 cbp-us.nccp.netflix.com
 cbp.nccp.netflix.com
+codecov.dta.netflix.com
 confluence.corp.netflix.com
 csi.dta.netflix.com
 design-tech-real-data.prototypes.netflix.com
@@ -78,6 +79,7 @@ subtools-test.netflix.com
 sue.dta.netflix.com
 tenfootui.cast.netflix.com
 tenfootui.netflix.com
+testplan.dta.netflix.com
 thesecret.corp.netflix.com
 utpublish.dta.netflix.com
 venkman.cluster.us-east-1.prod.cloud.netflix.com
